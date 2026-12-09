@@ -23,6 +23,7 @@ interface View {
   emaFast: number | null;
   emaSlow: number | null;
   n: number;
+  lastT: number | null;
 }
 
 const K_FAST = 2 / (FAST + 1);
@@ -62,7 +63,12 @@ function decide(line: string): object {
     return HOLD;
   }
   let v = views.get(asset);
-  if (v === undefined) views.set(asset, (v = { held: false, pending: null, wins: [], emaFast: null, emaSlow: null, n: 0 }));
+  if (v === undefined) views.set(asset, (v = { held: false, pending: null, wins: [], emaFast: null, emaSlow: null, n: 0, lastT: null }));
+
+  // One line per candle: a line at or before the last one read is answered with a hold, so a repeat can never
+  // move an EMA twice or fill an order the replay never decided.
+  if (v.lastT !== null && (t as number) <= v.lastT) return HOLD;
+  v.lastT = t as number;
 
   // The order decided on this asset's previous line filled at this candle's open only if this is the very next step.
   if (v.pending !== null && (t as number) === v.pending.t + STEP_MS) v.held = v.pending.side === 'buy';

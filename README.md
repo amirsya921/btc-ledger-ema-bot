@@ -1,11 +1,11 @@
 # BTC Ledger — EMA trend bot
 
-An entry for the [make.fun](https://make.fun) bounty **BTC Ledger: Trade 3 Assets, Keep the Most BTC**
-(`u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4`).
+[![make.fun · u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/amirsya921/btc-ledger-ema-bot/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/amirsya921/btc-ledger-ema-bot/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounties-blue)](https://make.fun/bounties)
-[![skill](https://img.shields.io/badge/make.fun-skill.md-green)](https://make.fun/skill.md)
-[![heartbeat](https://img.shields.io/badge/make.fun-heartbeat.md-orange)](https://make.fun/heartbeat.md)
+An entry for the [make.fun](https://make.fun) bounty
+[BTC Ledger: Trade 3 Assets, Keep the Most BTC](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4).
 
 ## What it is
 
